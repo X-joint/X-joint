@@ -10,8 +10,8 @@
 以下是我们的热招岗位：
 
 工作地点：北京
-1. [社招]([https://app.mokahr.com/recommendation-recruitment/step/94906?recommendCode=NTAsqvg#/job/d23793a6-d6eb-4413-89c7-198e66a552dc](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/jobs?zhineng%5B0%5D=202189))
-2. [校招]([[[https://app.mokahr.com/recommendation-recruitment/step/94906?recommendCode=NTAsqvg#/job/d23793a6-d6eb-4413-89c7-198e66a552dc](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/jobs?zhineng%5B0%5D=202189](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/jobs?page=1&anchorName=jobsList&zhineng%5B0%5D=205861))](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/jobs?page=1&anchorName=jobsList&zhineng%5B0%5D=205861)) 
+1. [社招](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/jobs?zhineng%5B0%5D=202189)
+2. [校招](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/jobs?page=1&anchorName=jobsList&zhineng%5B0%5D=205861)
 
 
 ---
@@ -29,7 +29,7 @@
 ### 📬 Contact
 
 [![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/X-joint)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/roy-l-896757323/)
+[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/rl09/)
 [![小红书](https://img.shields.io/badge/-小红书-FF2442?style=flat&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/64c122470000000014039c63)
 [![Email](https://img.shields.io/badge/-Email-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:quant_recruitment@126.com)
 
