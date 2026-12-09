@@ -45,5 +45,4 @@
   <img src="./assets/kimi-custom.png" width="38" />
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/dark/qwen-color.png" width="38" />
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/dark/openclaw-color.png" width="38" />
-  <img src="./assets/stepfun-logo.png" width="38" />
 </p>
