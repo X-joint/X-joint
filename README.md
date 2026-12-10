@@ -11,7 +11,7 @@
 以下是我们的热招岗位：
 
 工作地点：北京
-1. [社招](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/jobs?zhineng%5B0%5D=202189)
+1. [社招|数据算法工程师](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/job/940165b0-23c6-4012-8e0d-4e65a4e8c7bf)
 2. [校招](https://app.mokahr.com/social-recruitment/kendallsquarecap/144869?locale=zh-CN#/jobs?page=1&anchorName=jobsList&zhineng%5B0%5D=205861)
 
 
