@@ -29,6 +29,8 @@
 
 团队核心成员毕业于哈佛、MIT、加州理工等院校，曾在Tower,Jump,Jane Street等国际一线量化金融公司工作。投研团队来自清华、北大、复旦、浙大、中科大、港大、港中文、新国立等海内外知名院校，涵盖数学、计算机科学、统计学、应用力学，电子信息等跨界组合，以复杂系统视角解构市场。
 
+Kendall Square Capital is a quantitative hedge fund that focuses on the Chinese equity and futures markets. The core team graduated from universities including Harvard and MIT, and had prior experience in first-tier funds and internet companies in China and the US. We seek continuous strategy innovation through the use of the latest technology in the financial markets. We encourage a culture of sincerity, cooperation, and efficiency. Kendall Square is registered with the AMAC and strives to provide investors with high quality quantitative investing products.
+
 官网：https://www.kendallsquarecap.com/
 
 ---
